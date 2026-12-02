@@ -1,0 +1,211 @@
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Invalid email or password."
+msgstr "E-mail ou senha inválidos."
+
+msgid "You have been logged out."
+msgstr "Você saiu da sua conta."
+
+msgid "Welcome to ManiaDiceRpg, {0}!"
+msgstr "Bem-vindo ao ManiaDiceRpg, {0}!"
+
+msgid "Please fix the errors below."
+msgstr "Corrija os erros abaixo."
+
+msgid "If this email is registered, you will receive a link to reset your password."
+msgstr "Se este e-mail estiver cadastrado, você receberá um link para redefinir sua senha."
+
+msgid "This password reset link is invalid or has expired."
+msgstr "Este link de redefinição de senha é inválido ou expirou."
+
+msgid "Your password has been changed. You can log in now."
+msgstr "Sua senha foi alterada. Você já pode entrar."
+
+msgid "Login with {0} is not available yet."
+msgstr "O login com {0} ainda não está disponível."
+
+msgid "Login with {0} was cancelled."
+msgstr "O login com {0} foi cancelado."
+
+msgid "Your login session expired. Please try again."
+msgstr "Sua sessão de login expirou. Tente novamente."
+
+msgid "We could not get a verified email from {0}. Please use another login method."
+msgstr "Não conseguimos obter um e-mail verificado do {0}. Use outro método de login."
+
+msgid "Login with {0} failed. Please try again."
+msgstr "O login com {0} falhou. Tente novamente."
+
+msgid "Reset your ManiaDiceRpg password"
+msgstr "Redefina sua senha do ManiaDiceRpg"
+
+msgid "Please enter your name."
+msgstr "Informe seu nome."
+
+msgid "Please enter a valid email address."
+msgstr "Informe um e-mail válido."
+
+msgid "Please enter a password."
+msgstr "Informe uma senha."
+
+msgid "The password must be at least {0} characters long."
+msgstr "A senha deve ter pelo menos {0} caracteres."
+
+msgid "Please confirm your password."
+msgstr "Confirme sua senha."
+
+msgid "The passwords do not match."
+msgstr "As senhas não conferem."
+
+msgid "This email is already registered."
+msgstr "Este e-mail já está cadastrado."
+
+msgid "Home"
+msgstr "Início"
+
+msgid "Hello,"
+msgstr "Olá,"
+
+msgid "Your adventures will appear here soon."
+msgstr "Suas aventuras aparecerão aqui em breve."
+
+msgid "Tabletop RPG, online"
+msgstr "RPG de mesa, online"
+
+msgid "Your story"
+msgstr "Sua história"
+
+msgid "starts"
+msgstr "começa"
+
+msgid "here."
+msgstr "aqui."
+
+msgid "Build your character, gather your party and roll the dice. A simple place to play RPG with the people you like."
+msgstr "Crie seu personagem, reúna seu grupo e role os dados. Um lugar simples para jogar RPG com quem você gosta."
+
+msgid "Your email"
+msgstr "Seu e-mail"
+
+msgid "Enter your email"
+msgstr "Digite seu e-mail"
+
+msgid "Get started"
+msgstr "Começar"
+
+msgid "Forgot your password?"
+msgstr "Esqueceu sua senha?"
+
+msgid "Forgot your"
+msgstr "Esqueceu sua"
+
+msgid "password?"
+msgstr "senha?"
+
+msgid "Enter your email and we will send you a link to choose a new password."
+msgstr "Digite seu e-mail e enviaremos um link para você escolher uma nova senha."
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Send reset link"
+msgstr "Enviar link"
+
+msgid "Back to sign in"
+msgstr "Voltar para o login"
+
+msgid "Sign in"
+msgstr "Entrar"
+
+msgid "Welcome"
+msgstr "Que bom"
+
+msgid "back."
+msgstr "te ver."
+
+msgid "Sign in to continue your adventure."
+msgstr "Entre para continuar sua aventura."
+
+msgid "Password"
+msgstr "Senha"
+
+msgid "New here?"
+msgstr "Novo por aqui?"
+
+msgid "Create an account"
+msgstr "Crie uma conta"
+
+msgid "starts here."
+msgstr "começa aqui."
+
+msgid "Create your account and gather your party."
+msgstr "Crie sua conta e reúna seu grupo."
+
+msgid "Name"
+msgstr "Nome"
+
+msgid "Confirm password"
+msgstr "Confirmar senha"
+
+msgid "Create account"
+msgstr "Criar conta"
+
+msgid "Already have an account?"
+msgstr "Já tem uma conta?"
+
+msgid "Choose a new password"
+msgstr "Escolha uma nova senha"
+
+msgid "Choose a new"
+msgstr "Escolha uma nova"
+
+msgid "password."
+msgstr "senha."
+
+msgid "Use at least {0} characters."
+msgstr "Use pelo menos {0} caracteres."
+
+msgid "New password"
+msgstr "Nova senha"
+
+msgid "Save password"
+msgstr "Salvar senha"
+
+msgid "About"
+msgstr "Sobre"
+
+msgid "Community"
+msgstr "Comunidade"
+
+msgid "Log out"
+msgstr "Sair"
+
+msgid "Change language"
+msgstr "Mudar idioma"
+
+msgid "or"
+msgstr "ou"
+
+msgid "Continue with {0}"
+msgstr "Continuar com {0}"
+
+msgid "Hello {0},"
+msgstr "Olá, {0},"
+
+msgid "We received a request to reset your ManiaDiceRpg password. Click the link below to choose a new one. The link is valid for 1 hour."
+msgstr "Recebemos um pedido para redefinir sua senha do ManiaDiceRpg. Clique no link abaixo para escolher uma nova. O link é válido por 1 hora."
+
+msgid "Reset my password"
+msgstr "Redefinir minha senha"
+
+msgid "If you did not ask for this, you can ignore this email."
+msgstr "Se você não pediu isso, pode ignorar este e-mail."
+
+msgid "Back"
+msgstr "Voltar"

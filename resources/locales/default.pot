@@ -1,0 +1,304 @@
+# LANGUAGE translation of CakePHP Application
+# Copyright YEAR NAME <EMAIL@ADDRESS>
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"POT-Creation-Date: 2026-12-02 20:18+0000\n"
+"PO-Revision-Date: YYYY-mm-DD HH:MM+ZZZZ\n"
+"Last-Translator: NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: ./src/Controller/UsersController.php:66
+msgid "Invalid email or password."
+msgstr ""
+
+#: ./src/Controller/UsersController.php:85
+msgid "You have been logged out."
+msgstr ""
+
+#: ./src/Controller/UsersController.php:115
+msgid "Welcome to ManiaDiceRpg, {0}!"
+msgstr ""
+
+#: ./src/Controller/UsersController.php:120
+#: ./src/Controller/UsersController.php:198
+msgid "Please fix the errors below."
+msgstr ""
+
+#: ./src/Controller/UsersController.php:166
+msgid "If this email is registered, you will receive a link to reset your password."
+msgstr ""
+
+#: ./src/Controller/UsersController.php:186
+msgid "This password reset link is invalid or has expired."
+msgstr ""
+
+#: ./src/Controller/UsersController.php:193
+msgid "Your password has been changed. You can log in now."
+msgstr ""
+
+#: ./src/Controller/UsersController.php:221
+msgid "Login with {0} is not available yet."
+msgstr ""
+
+#: ./src/Controller/UsersController.php:250
+msgid "Login with {0} was cancelled."
+msgstr ""
+
+#: ./src/Controller/UsersController.php:255
+msgid "Your login session expired. Please try again."
+msgstr ""
+
+#: ./src/Controller/UsersController.php:264
+msgid "We could not get a verified email from {0}. Please use another login method."
+msgstr ""
+
+#: ./src/Controller/UsersController.php:272
+msgid "Login with {0} failed. Please try again."
+msgstr ""
+
+#: ./src/Mailer/UserMailer.php:26
+msgid "Reset your ManiaDiceRpg password"
+msgstr ""
+
+#: ./src/Model/Table/UsersTable.php:55
+msgid "Please enter your name."
+msgstr ""
+
+#: ./src/Model/Table/UsersTable.php:58
+#: ./src/Model/Table/UsersTable.php:61
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: ./src/Model/Table/UsersTable.php:106
+msgid "Please enter a password."
+msgstr ""
+
+#: ./src/Model/Table/UsersTable.php:110
+msgid "The password must be at least {0} characters long."
+msgstr ""
+
+#: ./src/Model/Table/UsersTable.php:113
+msgid "Please confirm your password."
+msgstr ""
+
+#: ./src/Model/Table/UsersTable.php:114
+msgid "The passwords do not match."
+msgstr ""
+
+#: ./src/Model/Table/UsersTable.php:127
+msgid "This email is already registered."
+msgstr ""
+
+#: ./templates/Home/index.php:8
+msgid "Home"
+msgstr ""
+
+#: ./templates/Home/index.php:11
+msgid "Hello,"
+msgstr ""
+
+#: ./templates/Home/index.php:12
+msgid "Your adventures will appear here soon."
+msgstr ""
+
+#: ./templates/LandingPage/index.php:8
+#: ./templates/LandingPage/index.php:12
+msgid "Tabletop RPG, online"
+msgstr ""
+
+#: ./templates/LandingPage/index.php:13
+#: ./templates/Users/register.php:16
+msgid "Your story"
+msgstr ""
+
+#: ./templates/LandingPage/index.php:13
+msgid "starts"
+msgstr ""
+
+#: ./templates/LandingPage/index.php:13
+msgid "here."
+msgstr ""
+
+#: ./templates/LandingPage/index.php:14
+msgid "Build your character, gather your party and roll the dice. A simple place to play RPG with the people you like."
+msgstr ""
+
+#: ./templates/LandingPage/index.php:17
+msgid "Your email"
+msgstr ""
+
+#: ./templates/LandingPage/index.php:18
+msgid "Enter your email"
+msgstr ""
+
+#: ./templates/LandingPage/index.php:20
+msgid "Get started"
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:6
+#: ./templates/Users/login.php:24
+msgid "Forgot your password?"
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:9
+msgid "Forgot your"
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:9
+msgid "password?"
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:10
+msgid "Enter your email and we will send you a link to choose a new password."
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:14
+#: ./templates/Users/login.php:15
+#: ./templates/Users/register.php:21
+msgid "Email"
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:18
+msgid "Send reset link"
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:23
+msgid "Back to sign in"
+msgstr ""
+
+#: ./templates/Users/login.php:7
+#: ./templates/Users/login.php:27
+#: ./templates/Users/register.php:33
+#: ./templates/element/header.php:26
+msgid "Sign in"
+msgstr ""
+
+#: ./templates/Users/login.php:10
+msgid "Welcome"
+msgstr ""
+
+#: ./templates/Users/login.php:10
+msgid "back."
+msgstr ""
+
+#: ./templates/Users/login.php:11
+msgid "Sign in to continue your adventure."
+msgstr ""
+
+#: ./templates/Users/login.php:19
+#: ./templates/Users/register.php:22
+msgid "Password"
+msgstr ""
+
+#: ./templates/Users/login.php:34
+msgid "New here?"
+msgstr ""
+
+#: ./templates/Users/login.php:35
+#: ./templates/Users/register.php:8
+msgid "Create an account"
+msgstr ""
+
+#: ./templates/Users/register.php:16
+msgid "starts here."
+msgstr ""
+
+#: ./templates/Users/register.php:17
+msgid "Create your account and gather your party."
+msgstr ""
+
+#: ./templates/Users/register.php:20
+msgid "Name"
+msgstr ""
+
+#: ./templates/Users/register.php:23
+#: ./templates/Users/reset_password.php:20
+msgid "Confirm password"
+msgstr ""
+
+#: ./templates/Users/register.php:25
+msgid "Create account"
+msgstr ""
+
+#: ./templates/Users/register.php:32
+msgid "Already have an account?"
+msgstr ""
+
+#: ./templates/Users/reset_password.php:8
+msgid "Choose a new password"
+msgstr ""
+
+#: ./templates/Users/reset_password.php:15
+msgid "Choose a new"
+msgstr ""
+
+#: ./templates/Users/reset_password.php:15
+msgid "password."
+msgstr ""
+
+#: ./templates/Users/reset_password.php:16
+msgid "Use at least {0} characters."
+msgstr ""
+
+#: ./templates/Users/reset_password.php:19
+msgid "New password"
+msgstr ""
+
+#: ./templates/Users/reset_password.php:22
+msgid "Save password"
+msgstr ""
+
+#: ./templates/element/header.php:14
+msgid "About"
+msgstr ""
+
+#: ./templates/element/header.php:15
+msgid "Community"
+msgstr ""
+
+#: ./templates/element/header.php:21
+msgid "Log out"
+msgstr ""
+
+#: ./templates/element/language_switcher.php:12
+msgid "Change language"
+msgstr ""
+
+#: ./templates/element/social_buttons.php:15
+msgid "or"
+msgstr ""
+
+#: ./templates/element/social_buttons.php:20
+msgid "Continue with {0}"
+msgstr ""
+
+#: ./templates/email/html/reset_password.php:8
+#: ./templates/email/text/reset_password.php:8
+msgid "Hello {0},"
+msgstr ""
+
+#: ./templates/email/html/reset_password.php:9
+#: ./templates/email/text/reset_password.php:11
+msgid "We received a request to reset your ManiaDiceRpg password. Click the link below to choose a new one. The link is valid for 1 hour."
+msgstr ""
+
+#: ./templates/email/html/reset_password.php:10
+msgid "Reset my password"
+msgstr ""
+
+#: ./templates/email/html/reset_password.php:11
+#: ./templates/email/text/reset_password.php:17
+msgid "If you did not ask for this, you can ignore this email."
+msgstr ""
+
+#: ./templates/layout/error.php:36
+msgid "Back"
+msgstr ""
+

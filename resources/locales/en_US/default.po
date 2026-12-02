@@ -1,0 +1,208 @@
+msgid ""
+msgstr ""
+"Language: en_US\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Invalid email or password."
+msgstr ""
+
+msgid "You have been logged out."
+msgstr ""
+
+msgid "Welcome to ManiaDiceRpg, {0}!"
+msgstr ""
+
+msgid "Please fix the errors below."
+msgstr ""
+
+msgid "If this email is registered, you will receive a link to reset your password."
+msgstr ""
+
+msgid "This password reset link is invalid or has expired."
+msgstr ""
+
+msgid "Your password has been changed. You can log in now."
+msgstr ""
+
+msgid "Login with {0} is not available yet."
+msgstr ""
+
+msgid "Login with {0} was cancelled."
+msgstr ""
+
+msgid "Your login session expired. Please try again."
+msgstr ""
+
+msgid "We could not get a verified email from {0}. Please use another login method."
+msgstr ""
+
+msgid "Login with {0} failed. Please try again."
+msgstr ""
+
+msgid "Reset your ManiaDiceRpg password"
+msgstr ""
+
+msgid "Please enter your name."
+msgstr ""
+
+msgid "Please enter a valid email address."
+msgstr ""
+
+msgid "Please enter a password."
+msgstr ""
+
+msgid "The password must be at least {0} characters long."
+msgstr ""
+
+msgid "Please confirm your password."
+msgstr ""
+
+msgid "The passwords do not match."
+msgstr ""
+
+msgid "This email is already registered."
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+msgid "Hello,"
+msgstr ""
+
+msgid "Your adventures will appear here soon."
+msgstr ""
+
+msgid "Tabletop RPG, online"
+msgstr ""
+
+msgid "Your story"
+msgstr ""
+
+msgid "starts"
+msgstr ""
+
+msgid "here."
+msgstr ""
+
+msgid "Build your character, gather your party and roll the dice. A simple place to play RPG with the people you like."
+msgstr ""
+
+msgid "Your email"
+msgstr ""
+
+msgid "Enter your email"
+msgstr ""
+
+msgid "Get started"
+msgstr ""
+
+msgid "Forgot your password?"
+msgstr ""
+
+msgid "Forgot your"
+msgstr ""
+
+msgid "password?"
+msgstr ""
+
+msgid "Enter your email and we will send you a link to choose a new password."
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Send reset link"
+msgstr ""
+
+msgid "Back to sign in"
+msgstr ""
+
+msgid "Sign in"
+msgstr ""
+
+msgid "Welcome"
+msgstr ""
+
+msgid "back."
+msgstr ""
+
+msgid "Sign in to continue your adventure."
+msgstr ""
+
+msgid "Password"
+msgstr ""
+
+msgid "New here?"
+msgstr ""
+
+msgid "Create an account"
+msgstr ""
+
+msgid "starts here."
+msgstr ""
+
+msgid "Create your account and gather your party."
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Confirm password"
+msgstr ""
+
+msgid "Create account"
+msgstr ""
+
+msgid "Already have an account?"
+msgstr ""
+
+msgid "Choose a new password"
+msgstr ""
+
+msgid "Choose a new"
+msgstr ""
+
+msgid "password."
+msgstr ""
+
+msgid "Use at least {0} characters."
+msgstr ""
+
+msgid "New password"
+msgstr ""
+
+msgid "Save password"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Community"
+msgstr ""
+
+msgid "Log out"
+msgstr ""
+
+msgid "Change language"
+msgstr ""
+
+msgid "or"
+msgstr ""
+
+msgid "Continue with {0}"
+msgstr ""
+
+msgid "Hello {0},"
+msgstr ""
+
+msgid "We received a request to reset your ManiaDiceRpg password. Click the link below to choose a new one. The link is valid for 1 hour."
+msgstr ""
+
+msgid "Reset my password"
+msgstr ""
+
+msgid "If you did not ask for this, you can ignore this email."
+msgstr ""
+
+msgid "Back"
+msgstr ""
