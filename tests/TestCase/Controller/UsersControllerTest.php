@@ -28,7 +28,7 @@ class UsersControllerTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
-        $this->enableCsrfToken();
+        $this->enableCsrfToken('maniadice_csrf');
         $this->enableRetainFlashMessages();
     }
 
@@ -90,17 +90,36 @@ class UsersControllerTest extends TestCase
     {
         $this->get('/en/login');
         $this->assertResponseOk();
-        $this->assertResponseContains('Forgot your password?');
+        $this->assertResponseContains('Welcome back, traveler');
+        $this->assertResponseContains('Lost your map? Reset password');
+        $this->assertResponseContains('href="/en/forgot-password"');
         $this->assertResponseContains('Continue with Google');
         $this->assertResponseContains('Continue with GitHub');
         $this->assertResponseContains('Continue with Discord');
 
         $this->get('/pt/login');
-        $this->assertResponseContains('Esqueceu sua senha?');
+        $this->assertResponseContains('Bem-vindo de volta, viajante');
+        $this->assertResponseContains('Perdeu o mapa? Redefinir senha');
         $this->assertResponseContains('href="/pt/auth/google"');
 
         $this->get('/es/login');
-        $this->assertResponseContains('¿Olvidaste tu contraseña?');
+        $this->assertResponseContains('¿Perdiste el mapa? Restablecer contraseña');
+        $this->assertResponseContains('Continuar viaje');
+    }
+
+    public function testAuthPagesOpenAsPopupOverTheLanding(): void
+    {
+        foreach (['/pt/login', '/pt/register', '/pt/forgot-password'] as $url) {
+            $this->get($url);
+
+            $this->assertResponseOk();
+            // The landing page stays behind, unchanged and not interactive.
+            $this->assertResponseContains('class="md-page hero-bg" inert aria-hidden="true"', $url);
+            $this->assertResponseContains('Sua história', $url);
+            // The form is inside a modal dialog that closes back to the landing page.
+            $this->assertResponseContains('role="dialog" aria-modal="true"', $url);
+            $this->assertResponseContains('href="/pt" data-auth-close aria-label="Fechar"', $url);
+        }
     }
 
     public function testLoginSuccessRedirectsToHome(): void
@@ -163,9 +182,24 @@ class UsersControllerTest extends TestCase
         $this->assertResponseContains('value="player@example.com"');
     }
 
+    public function testRegisterPageShowsPassportAndPaths(): void
+    {
+        $this->get('/pt/register');
+
+        $this->assertResponseOk();
+        $this->assertResponseContains('Comece sua lenda');
+        $this->assertResponseContains('PASSAPORTE DO VIAJANTE');
+        $this->assertResponseContains('value="wanderer"');
+        $this->assertResponseContains('value="scholar"');
+        $this->assertResponseContains('value="master"');
+        $this->assertResponseContains('Andarilho');
+        $this->assertResponseContains('Carimbar meu passaporte');
+    }
+
     public function testRegisterCreatesUserAndLogsIn(): void
     {
         $this->post('/pt/register', [
+            'traveler_class' => 'master',
             'name' => 'Novo Jogador',
             'email' => 'novo@example.com',
             'password' => 'senha12345',
@@ -175,7 +209,36 @@ class UsersControllerTest extends TestCase
         $this->assertRedirect('/pt/home');
         $user = $this->getTableLocator()->get('Users')->find()->where(['email' => 'novo@example.com'])->firstOrFail();
         $this->assertSame('pt', $user->get('locale'));
+        $this->assertSame('master', $user->get('traveler_class'));
         $this->assertSession($user->get('id'), 'Auth.id');
+    }
+
+    public function testRegisterDefaultsToWanderer(): void
+    {
+        $this->post('/en/register', [
+            'name' => 'Default Path',
+            'email' => 'default@example.com',
+            'password' => 'password123',
+            'password_confirm' => 'password123',
+        ]);
+
+        $this->assertRedirect('/en/home');
+        $user = $this->getTableLocator()->get('Users')->find()->where(['email' => 'default@example.com'])->firstOrFail();
+        $this->assertSame('wanderer', $user->get('traveler_class'));
+    }
+
+    public function testRegisterRejectsUnknownPath(): void
+    {
+        $this->post('/en/register', [
+            'traveler_class' => 'necromancer',
+            'name' => 'Bad Path',
+            'email' => 'bad@example.com',
+            'password' => 'password123',
+            'password_confirm' => 'password123',
+        ]);
+
+        $this->assertResponseOk();
+        $this->assertResponseContains('Please choose a valid path.');
     }
 
     public function testRegisterShowsValidationErrors(): void
@@ -199,7 +262,8 @@ class UsersControllerTest extends TestCase
         $this->get('/es/forgot-password');
 
         $this->assertResponseOk();
-        $this->assertResponseContains('Enviar enlace');
+        $this->assertResponseContains('¿Perdiste el mapa?');
+        $this->assertResponseContains('Envíame un nuevo mapa');
     }
 
     public function testForgotPasswordSendsEmailWithLocalizedLink(): void
@@ -232,7 +296,8 @@ class UsersControllerTest extends TestCase
         $this->get('/en/reset-password/' . UsersFixture::VALID_TOKEN);
 
         $this->assertResponseOk();
-        $this->assertResponseContains('Save password');
+        $this->assertResponseContains('Draw a new map');
+        $this->assertResponseContains('Save my new map');
     }
 
     public function testResetPasswordWithExpiredToken(): void

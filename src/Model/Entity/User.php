@@ -14,6 +14,7 @@ use Cake\ORM\Entity;
  * @property string $email
  * @property string|null $password
  * @property string|null $avatar_url
+ * @property string $traveler_class wanderer|scholar|master
  * @property string $locale
  * @property string|null $password_reset_token
  * @property \Cake\I18n\DateTime|null $password_reset_expires
@@ -34,6 +35,7 @@ class User extends Entity
         'password' => true,
         'password_confirm' => true,
         'avatar_url' => true,
+        'traveler_class' => true,
         'locale' => true,
     ];
 

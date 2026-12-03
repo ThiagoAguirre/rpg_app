@@ -51,6 +51,9 @@ msgstr "Escribe tu nombre."
 msgid "Please enter a valid email address."
 msgstr "Escribe un correo válido."
 
+msgid "Please choose a valid path."
+msgstr "Elige un camino válido."
+
 msgid "Please enter a password."
 msgstr "Escribe una contraseña."
 
@@ -66,17 +69,386 @@ msgstr "Las contraseñas no coinciden."
 msgid "This email is already registered."
 msgstr "Este correo ya está registrado."
 
-msgid "Home"
-msgstr "Inicio"
+msgid "Studio"
+msgstr "Estudio"
 
-msgid "Hello,"
-msgstr "Hola,"
+msgid "Stories"
+msgstr "Historias"
 
-msgid "Your adventures will appear here soon."
-msgstr "Tus aventuras aparecerán aquí pronto."
+msgid "Arcs, chapters and plot."
+msgstr "Arcos, capítulos y trama."
+
+msgid "New arc or chapter…"
+msgstr "Nuevo arco o capítulo…"
+
+msgid "Characters"
+msgstr "Personajes"
+
+msgid "Heroes, villains and sidekicks."
+msgstr "Héroes, villanos y secundarios."
+
+msgid "Character name…"
+msgstr "Nombre del personaje…"
+
+msgid "Items"
+msgstr "Objetos"
+
+msgid "Weapons, relics and objects."
+msgstr "Armas, reliquias y objetos."
+
+msgid "Item name…"
+msgstr "Nombre del objeto…"
+
+msgid "Spells"
+msgstr "Magias"
+
+msgid "Spells, powers and magic systems."
+msgstr "Hechizos, poderes y sistemas mágicos."
+
+msgid "Spell name…"
+msgstr "Nombre de la magia…"
+
+msgid "Creatures"
+msgstr "Criaturas"
+
+msgid "Beasts, monsters and races."
+msgstr "Bestias, monstruos y razas."
+
+msgid "Creature name…"
+msgstr "Nombre de la criatura…"
+
+msgid "Grimoire"
+msgstr "Grimorio"
+
+msgid "Rules, rituals and hidden knowledge."
+msgstr "Reglas, rituales y conocimiento oculto."
+
+msgid "New grimoire entry…"
+msgstr "Nueva entrada del grimorio…"
+
+msgid "Armor"
+msgstr "Armaduras"
+
+msgid "Protection, shields and outfits."
+msgstr "Protecciones, escudos y trajes."
+
+msgid "Armor name…"
+msgstr "Nombre de la armadura…"
+
+msgid "Universe"
+msgstr "Universo"
+
+msgid "Realms, places and geography."
+msgstr "Reinos, lugares y geografía."
+
+msgid "New place or realm…"
+msgstr "Nuevo lugar o reino…"
+
+msgid "Library"
+msgstr "Biblioteca"
+
+msgid "Explore"
+msgstr "Explorar"
+
+msgid "Timeline"
+msgstr "Cronología"
+
+msgid "Draft"
+msgstr "Borrador"
+
+msgid "Editing"
+msgstr "En edición"
+
+msgid "In progress"
+msgstr "En curso"
+
+msgid "{0} record"
+msgstr "{0} registro"
+
+msgid "{0} records"
+msgstr "{0} registros"
+
+msgid "{0} chapter"
+msgstr "{0} capítulo"
+
+msgid "{0} chapters"
+msgstr "{0} capítulos"
+
+msgid "Remove"
+msgstr "Quitar"
+
+msgid "{0}: “{1}” added"
+msgstr "{0}: “{1}” añadido"
+
+msgid "Story “{0}” created"
+msgstr "Historia “{0}” creada"
+
+msgid "Welcome to ManiaDiceRpg, {0}! Start by creating your first story."
+msgstr "¡Bienvenido a ManiaDiceRpg, {0}! Empieza creando tu primera historia."
+
+msgid "Main"
+msgstr "Principal"
+
+msgid "Notifications"
+msgstr "Notificaciones"
+
+msgid "Mark as read"
+msgstr "Marcar como leídas"
+
+msgid "Account menu"
+msgstr "Menú de la cuenta"
+
+msgid "My stories"
+msgstr "Mis historias"
+
+msgid "Activity"
+msgstr "Actividad"
+
+msgid "New story"
+msgstr "Nueva historia"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Log out"
+msgstr "Cerrar sesión"
+
+msgid "Shortcuts"
+msgstr "Atajos"
+
+msgid "Your Worlds,"
+msgstr "Tus Mundos,"
+
+msgid "Your Stories"
+msgstr "Tus Historias"
+
+msgid "Create, organize and expand your universes in one place."
+msgstr "Crea, organiza y expande tus universos en un solo lugar."
+
+msgid "New Story"
+msgstr "Nueva Historia"
+
+msgid "Nothing here yet. Add the first one."
+msgstr "Nada aquí todavía. Añade el primero."
+
+msgid "Add entry"
+msgstr "Añadir registro"
+
+msgid "Add"
+msgstr "Añadir"
+
+msgid "Castle on a cliff at sunset"
+msgstr "Castillo sobre un acantilado al atardecer"
+
+msgid "New Project"
+msgstr "Nuevo Proyecto"
+
+msgid "Previous"
+msgstr "Anteriores"
+
+msgid "Next"
+msgstr "Siguientes"
+
+msgid "Search stories"
+msgstr "Buscar historias"
+
+msgid "Search by title…"
+msgstr "Buscar por título…"
+
+msgid "No stories found."
+msgstr "No se encontraron historias."
+
+msgid "Explore your world"
+msgstr "Explora tu mundo"
+
+msgid "Your actions show up here: new stories, characters, items and more."
+msgstr "Tus acciones aparecen aquí: nuevas historias, personajes, objetos y más."
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Title"
+msgstr "Título"
+
+msgid "E.g.: The Vermilion Chronicles"
+msgstr "Ej.: Las Crónicas de Bermellón"
+
+msgid "Give your story a title."
+msgstr "Dale un título a tu historia."
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "Chapters"
+msgstr "Capítulos"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Create"
+msgstr "Crear"
 
 msgid "Tabletop RPG, online"
 msgstr "RPG de mesa, online"
+
+msgid "Reset password"
+msgstr "Restablecer contraseña"
+
+msgid "Every road can be found again"
+msgstr "Todo camino puede volver a encontrarse"
+
+msgid "Lost your map?"
+msgstr "¿Perdiste el mapa?"
+
+msgid "Lost traveler"
+msgstr "Viajero perdido"
+
+msgid "LOST MAP"
+msgstr "MAPA PERDIDO"
+
+msgid "Tell us your email and a messenger will bring you a new path."
+msgstr "Dinos tu correo y un mensajero te llevará un nuevo camino."
+
+msgid "Enter the email of your passport and we will send you a link to choose a new secret word."
+msgstr "Escribe el correo de tu pasaporte y te enviaremos un enlace para elegir una nueva palabra secreta."
+
+msgid "Email"
+msgstr "Correo"
+
+msgid "you@realm.com"
+msgstr "tu@reino.com"
+
+msgid "Send me a new map"
+msgstr "Envíame un nuevo mapa"
+
+msgid "Back to sign in"
+msgstr "Volver a iniciar sesión"
+
+msgid "Sign in"
+msgstr "Iniciar sesión"
+
+msgid "Every journey begins with a name"
+msgstr "Todo viaje empieza con un nombre"
+
+msgid "Welcome back, traveler"
+msgstr "Bienvenido de nuevo, viajero"
+
+msgid "Welcome home"
+msgstr "De vuelta en casa"
+
+msgid "Your campaigns, characters and worlds are waiting where you left them."
+msgstr "Tus campañas, personajes y mundos te esperan donde los dejaste."
+
+msgid "Secret word"
+msgstr "Palabra secreta"
+
+msgid "Lost your map? Reset password"
+msgstr "¿Perdiste el mapa? Restablecer contraseña"
+
+msgid "Resume the journey"
+msgstr "Retomar el viaje"
+
+msgid "Wanderer"
+msgstr "Errante"
+
+msgid "Explores worlds"
+msgstr "Explora mundos"
+
+msgid "Lorekeeper"
+msgstr "Guardián"
+
+msgid "Writes the lore"
+msgstr "Escribe el lore"
+
+msgid "Game Master"
+msgstr "Máster"
+
+msgid "Runs campaigns"
+msgstr "Dirige campañas"
+
+msgid "Nameless one"
+msgstr "Sin nombre"
+
+msgid "Create an account"
+msgstr "Crea una cuenta"
+
+msgid "Begin your legend"
+msgstr "Comienza tu leyenda"
+
+msgid "NEW BLOOD"
+msgstr "SANGRE NUEVA"
+
+msgid "FIRST STEP"
+msgstr "PRIMER PASO"
+
+msgid "Your passport fills with stamps as you create campaigns, characters and worlds."
+msgstr "Tu pasaporte se llena de sellos a medida que creas campañas, personajes y mundos."
+
+msgid "Choose your path"
+msgstr "Elige tu camino"
+
+msgid "Traveler name"
+msgstr "Nombre de viajero"
+
+msgid "How shall the bards call you?"
+msgstr "¿Cómo te llamarán los bardos?"
+
+msgid "Repeat the secret word"
+msgstr "Repite la palabra secreta"
+
+msgid "Stamp my passport"
+msgstr "Sellar mi pasaporte"
+
+msgid "Choose a new password"
+msgstr "Elige una nueva contraseña"
+
+msgid "Draw a new map"
+msgstr "Dibuja un nuevo mapa"
+
+msgid "NEW MAP"
+msgstr "NUEVO MAPA"
+
+msgid "Choose a new secret word. Your campaigns, characters and worlds stay where they are."
+msgstr "Elige una nueva palabra secreta. Tus campañas, personajes y mundos siguen donde están."
+
+msgid "Use at least {0} characters."
+msgstr "Usa al menos {0} caracteres."
+
+msgid "New secret word"
+msgstr "Nueva palabra secreta"
+
+msgid "Save my new map"
+msgstr "Guardar mi nuevo mapa"
+
+msgid "Traveler’s passport"
+msgstr "Pasaporte del viajero"
+
+msgid "TRAVELER’S PASSPORT"
+msgstr "PASAPORTE DEL VIAJERO"
+
+msgid "Class"
+msgstr "Clase"
+
+msgid "Origin"
+msgstr "Origen"
+
+msgid "Unknown lands"
+msgstr "Tierras desconocidas"
+
+msgid "Account"
+msgstr "Cuenta"
+
+msgid "Continue journey"
+msgstr "Continuar viaje"
+
+msgid "New traveler"
+msgstr "Nuevo viajero"
+
+msgid "About"
+msgstr "Acerca de"
+
+msgid "Community"
+msgstr "Comunidad"
 
 msgid "Your story"
 msgstr "Tu historia"
@@ -98,93 +470,6 @@ msgstr "Escribe tu correo"
 
 msgid "Get started"
 msgstr "Empezar"
-
-msgid "Forgot your password?"
-msgstr "¿Olvidaste tu contraseña?"
-
-msgid "Forgot your"
-msgstr "¿Olvidaste tu"
-
-msgid "password?"
-msgstr "contraseña?"
-
-msgid "Enter your email and we will send you a link to choose a new password."
-msgstr "Escribe tu correo y te enviaremos un enlace para elegir una nueva contraseña."
-
-msgid "Email"
-msgstr "Correo"
-
-msgid "Send reset link"
-msgstr "Enviar enlace"
-
-msgid "Back to sign in"
-msgstr "Volver a iniciar sesión"
-
-msgid "Sign in"
-msgstr "Iniciar sesión"
-
-msgid "Welcome"
-msgstr "Bienvenido"
-
-msgid "back."
-msgstr "de nuevo."
-
-msgid "Sign in to continue your adventure."
-msgstr "Inicia sesión para continuar tu aventura."
-
-msgid "Password"
-msgstr "Contraseña"
-
-msgid "New here?"
-msgstr "¿Eres nuevo?"
-
-msgid "Create an account"
-msgstr "Crea una cuenta"
-
-msgid "starts here."
-msgstr "empieza aquí."
-
-msgid "Create your account and gather your party."
-msgstr "Crea tu cuenta y reúne a tu grupo."
-
-msgid "Name"
-msgstr "Nombre"
-
-msgid "Confirm password"
-msgstr "Confirmar contraseña"
-
-msgid "Create account"
-msgstr "Crear cuenta"
-
-msgid "Already have an account?"
-msgstr "¿Ya tienes una cuenta?"
-
-msgid "Choose a new password"
-msgstr "Elige una nueva contraseña"
-
-msgid "Choose a new"
-msgstr "Elige una nueva"
-
-msgid "password."
-msgstr "contraseña."
-
-msgid "Use at least {0} characters."
-msgstr "Usa al menos {0} caracteres."
-
-msgid "New password"
-msgstr "Nueva contraseña"
-
-msgid "Save password"
-msgstr "Guardar contraseña"
-
-msgid "About"
-msgstr "Acerca de"
-
-msgid "Community"
-msgstr "Comunidad"
-
-msgid "Log out"
-msgstr "Cerrar sesión"
 
 msgid "Change language"
 msgstr "Cambiar idioma"

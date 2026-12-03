@@ -46,6 +46,9 @@ class UsersController extends AppController
             'socialLogin',
             'socialCallback',
         ]);
+
+        // "Traveler's passport" layout for login, register and password pages.
+        $this->viewBuilder()->setLayout('auth');
     }
 
     /**
@@ -105,7 +108,7 @@ class UsersController extends AppController
 
         if ($this->request->is('post')) {
             $user = $this->Users->patchEntity($user, $this->request->getData(), [
-                'fields' => ['name', 'email', 'password', 'password_confirm'],
+                'fields' => ['name', 'email', 'password', 'password_confirm', 'traveler_class'],
                 'validate' => 'register',
             ]);
             $user->locale = $this->currentLang();

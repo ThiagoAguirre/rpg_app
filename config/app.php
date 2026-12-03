@@ -419,6 +419,8 @@ return [
      */
     'Session' => [
         'defaults' => 'php',
+        // Unique name: cookies on localhost are shared by every app/port.
+        'cookie' => 'maniadice_session',
     ],
 
     /**

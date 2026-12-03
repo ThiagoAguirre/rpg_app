@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
-"POT-Creation-Date: 2026-12-02 20:18+0000\n"
+"POT-Creation-Date: 2026-12-03 03:39+0000\n"
 "PO-Revision-Date: YYYY-mm-DD HH:MM+ZZZZ\n"
 "Last-Translator: NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <EMAIL@ADDRESS>\n"
@@ -14,52 +14,52 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: ./src/Controller/UsersController.php:66
+#: ./src/Controller/UsersController.php:69
 msgid "Invalid email or password."
 msgstr ""
 
-#: ./src/Controller/UsersController.php:85
+#: ./src/Controller/UsersController.php:88
 msgid "You have been logged out."
 msgstr ""
 
-#: ./src/Controller/UsersController.php:115
+#: ./src/Controller/UsersController.php:118
 msgid "Welcome to ManiaDiceRpg, {0}!"
 msgstr ""
 
-#: ./src/Controller/UsersController.php:120
-#: ./src/Controller/UsersController.php:198
+#: ./src/Controller/UsersController.php:123
+#: ./src/Controller/UsersController.php:202
 msgid "Please fix the errors below."
 msgstr ""
 
-#: ./src/Controller/UsersController.php:166
+#: ./src/Controller/UsersController.php:165
 msgid "If this email is registered, you will receive a link to reset your password."
 msgstr ""
 
-#: ./src/Controller/UsersController.php:186
+#: ./src/Controller/UsersController.php:190
 msgid "This password reset link is invalid or has expired."
 msgstr ""
 
-#: ./src/Controller/UsersController.php:193
+#: ./src/Controller/UsersController.php:197
 msgid "Your password has been changed. You can log in now."
 msgstr ""
 
-#: ./src/Controller/UsersController.php:221
+#: ./src/Controller/UsersController.php:225
 msgid "Login with {0} is not available yet."
 msgstr ""
 
-#: ./src/Controller/UsersController.php:250
+#: ./src/Controller/UsersController.php:254
 msgid "Login with {0} was cancelled."
 msgstr ""
 
-#: ./src/Controller/UsersController.php:255
+#: ./src/Controller/UsersController.php:259
 msgid "Your login session expired. Please try again."
 msgstr ""
 
-#: ./src/Controller/UsersController.php:264
+#: ./src/Controller/UsersController.php:268
 msgid "We could not get a verified email from {0}. Please use another login method."
 msgstr ""
 
-#: ./src/Controller/UsersController.php:272
+#: ./src/Controller/UsersController.php:276
 msgid "Login with {0} failed. Please try again."
 msgstr ""
 
@@ -67,192 +67,569 @@ msgstr ""
 msgid "Reset your ManiaDiceRpg password"
 msgstr ""
 
-#: ./src/Model/Table/UsersTable.php:55
+#: ./src/Model/Table/UsersTable.php:62
 msgid "Please enter your name."
 msgstr ""
 
-#: ./src/Model/Table/UsersTable.php:58
-#: ./src/Model/Table/UsersTable.php:61
+#: ./src/Model/Table/UsersTable.php:65
+#: ./src/Model/Table/UsersTable.php:68
 msgid "Please enter a valid email address."
 msgstr ""
 
-#: ./src/Model/Table/UsersTable.php:106
+#: ./src/Model/Table/UsersTable.php:75
+msgid "Please choose a valid path."
+msgstr ""
+
+#: ./src/Model/Table/UsersTable.php:117
 msgid "Please enter a password."
 msgstr ""
 
-#: ./src/Model/Table/UsersTable.php:110
+#: ./src/Model/Table/UsersTable.php:121
 msgid "The password must be at least {0} characters long."
 msgstr ""
 
-#: ./src/Model/Table/UsersTable.php:113
+#: ./src/Model/Table/UsersTable.php:124
 msgid "Please confirm your password."
 msgstr ""
 
-#: ./src/Model/Table/UsersTable.php:114
+#: ./src/Model/Table/UsersTable.php:125
 msgid "The passwords do not match."
 msgstr ""
 
-#: ./src/Model/Table/UsersTable.php:127
+#: ./src/Model/Table/UsersTable.php:138
 msgid "This email is already registered."
 msgstr ""
 
-#: ./templates/Home/index.php:8
-msgid "Home"
+#: ./templates/Home/index.php:15
+#: ./templates/Home/index.php:54
+#: ./templates/Home/index.php:173
+msgid "Studio"
 msgstr ""
 
-#: ./templates/Home/index.php:11
-msgid "Hello,"
+#: ./templates/Home/index.php:43
+msgid "Stories"
 msgstr ""
 
-#: ./templates/Home/index.php:12
-msgid "Your adventures will appear here soon."
+#: ./templates/Home/index.php:43
+msgid "Arcs, chapters and plot."
+msgstr ""
+
+#: ./templates/Home/index.php:43
+msgid "New arc or chapter…"
+msgstr ""
+
+#: ./templates/Home/index.php:44
+msgid "Characters"
+msgstr ""
+
+#: ./templates/Home/index.php:44
+msgid "Heroes, villains and sidekicks."
+msgstr ""
+
+#: ./templates/Home/index.php:44
+msgid "Character name…"
+msgstr ""
+
+#: ./templates/Home/index.php:45
+msgid "Items"
+msgstr ""
+
+#: ./templates/Home/index.php:45
+msgid "Weapons, relics and objects."
+msgstr ""
+
+#: ./templates/Home/index.php:45
+msgid "Item name…"
+msgstr ""
+
+#: ./templates/Home/index.php:46
+msgid "Spells"
+msgstr ""
+
+#: ./templates/Home/index.php:46
+msgid "Spells, powers and magic systems."
+msgstr ""
+
+#: ./templates/Home/index.php:46
+msgid "Spell name…"
+msgstr ""
+
+#: ./templates/Home/index.php:47
+msgid "Creatures"
+msgstr ""
+
+#: ./templates/Home/index.php:47
+msgid "Beasts, monsters and races."
+msgstr ""
+
+#: ./templates/Home/index.php:47
+msgid "Creature name…"
+msgstr ""
+
+#: ./templates/Home/index.php:48
+msgid "Grimoire"
+msgstr ""
+
+#: ./templates/Home/index.php:48
+msgid "Rules, rituals and hidden knowledge."
+msgstr ""
+
+#: ./templates/Home/index.php:48
+msgid "New grimoire entry…"
+msgstr ""
+
+#: ./templates/Home/index.php:49
+msgid "Armor"
+msgstr ""
+
+#: ./templates/Home/index.php:49
+msgid "Protection, shields and outfits."
+msgstr ""
+
+#: ./templates/Home/index.php:49
+msgid "Armor name…"
+msgstr ""
+
+#: ./templates/Home/index.php:50
+msgid "Universe"
+msgstr ""
+
+#: ./templates/Home/index.php:50
+msgid "Realms, places and geography."
+msgstr ""
+
+#: ./templates/Home/index.php:50
+msgid "New place or realm…"
+msgstr ""
+
+#: ./templates/Home/index.php:55
+#: ./templates/Home/index.php:237
+#: ./templates/Home/index.php:239
+msgid "Library"
+msgstr ""
+
+#: ./templates/Home/index.php:56
+#: ./templates/Home/index.php:165
+#: ./templates/Home/index.php:251
+msgid "Explore"
+msgstr ""
+
+#: ./templates/Home/index.php:57
+#: ./templates/Home/index.php:166
+#: ./templates/Home/index.php:257
+#: ./templates/Home/index.php:258
+msgid "Timeline"
+msgstr ""
+
+#: ./templates/Home/index.php:68
+#: ./templates/Home/index.php:280
+msgid "Draft"
+msgstr ""
+
+#: ./templates/Home/index.php:69
+#: ./templates/Home/index.php:281
+msgid "Editing"
+msgstr ""
+
+#: ./templates/Home/index.php:70
+#: ./templates/Home/index.php:282
+msgid "In progress"
+msgstr ""
+
+#: ./templates/Home/index.php:73
+msgid "{0} record"
+msgstr ""
+
+#: ./templates/Home/index.php:74
+msgid "{0} records"
+msgstr ""
+
+#: ./templates/Home/index.php:75
+msgid "{0} chapter"
+msgstr ""
+
+#: ./templates/Home/index.php:76
+msgid "{0} chapters"
+msgstr ""
+
+#: ./templates/Home/index.php:77
+msgid "Remove"
+msgstr ""
+
+#: ./templates/Home/index.php:78
+msgid "{0}: “{1}” added"
+msgstr ""
+
+#: ./templates/Home/index.php:79
+msgid "Story “{0}” created"
+msgstr ""
+
+#: ./templates/Home/index.php:80
+msgid "Welcome to ManiaDiceRpg, {0}! Start by creating your first story."
+msgstr ""
+
+#: ./templates/Home/index.php:95
+msgid "Main"
+msgstr ""
+
+#: ./templates/Home/index.php:103
+#: ./templates/Home/index.php:109
+msgid "Notifications"
+msgstr ""
+
+#: ./templates/Home/index.php:110
+msgid "Mark as read"
+msgstr ""
+
+#: ./templates/Home/index.php:117
+msgid "Account menu"
+msgstr ""
+
+#: ./templates/Home/index.php:127
+msgid "My stories"
+msgstr ""
+
+#: ./templates/Home/index.php:128
+msgid "Activity"
+msgstr ""
+
+#: ./templates/Home/index.php:129
+#: ./templates/Home/index.php:160
+msgid "New story"
+msgstr ""
+
+#: ./templates/Home/index.php:131
+msgid "Language"
+msgstr ""
+
+#: ./templates/Home/index.php:139
+#: ./templates/element/header.php:21
+msgid "Log out"
+msgstr ""
+
+#: ./templates/Home/index.php:151
+msgid "Shortcuts"
+msgstr ""
+
+#: ./templates/Home/index.php:175
+msgid "Your Worlds,"
+msgstr ""
+
+#: ./templates/Home/index.php:175
+#: ./templates/Home/index.php:217
+#: ./templates/Home/index.php:220
+msgid "Your Stories"
+msgstr ""
+
+#: ./templates/Home/index.php:176
+msgid "Create, organize and expand your universes in one place."
+msgstr ""
+
+#: ./templates/Home/index.php:178
+#: ./templates/Home/index.php:243
+#: ./templates/Home/index.php:270
+msgid "New Story"
+msgstr ""
+
+#: ./templates/Home/index.php:189
+msgid "Nothing here yet. Add the first one."
+msgstr ""
+
+#: ./templates/Home/index.php:192
+msgid "Add entry"
+msgstr ""
+
+#: ./templates/Home/index.php:194
+msgid "Add"
+msgstr ""
+
+#: ./templates/Home/index.php:208
+msgid "Castle on a cliff at sunset"
+msgstr ""
+
+#: ./templates/Home/index.php:226
+msgid "New Project"
+msgstr ""
+
+#: ./templates/Home/index.php:229
+msgid "Previous"
+msgstr ""
+
+#: ./templates/Home/index.php:230
+msgid "Next"
+msgstr ""
+
+#: ./templates/Home/index.php:241
+msgid "Search stories"
+msgstr ""
+
+#: ./templates/Home/index.php:242
+msgid "Search by title…"
+msgstr ""
+
+#: ./templates/Home/index.php:246
+msgid "No stories found."
+msgstr ""
+
+#: ./templates/Home/index.php:252
+msgid "Explore your world"
+msgstr ""
+
+#: ./templates/Home/index.php:259
+msgid "Your actions show up here: new stories, characters, items and more."
+msgstr ""
+
+#: ./templates/Home/index.php:268
+#: ./templates/layout/auth.php:43
+msgid "Close"
+msgstr ""
+
+#: ./templates/Home/index.php:272
+msgid "Title"
+msgstr ""
+
+#: ./templates/Home/index.php:273
+msgid "E.g.: The Vermilion Chronicles"
+msgstr ""
+
+#: ./templates/Home/index.php:274
+msgid "Give your story a title."
+msgstr ""
+
+#: ./templates/Home/index.php:278
+msgid "Status"
+msgstr ""
+
+#: ./templates/Home/index.php:286
+msgid "Chapters"
+msgstr ""
+
+#: ./templates/Home/index.php:291
+msgid "Cancel"
+msgstr ""
+
+#: ./templates/Home/index.php:292
+msgid "Create"
 msgstr ""
 
 #: ./templates/LandingPage/index.php:8
-#: ./templates/LandingPage/index.php:12
+#: ./templates/element/landing_hero.php:11
 msgid "Tabletop RPG, online"
 msgstr ""
 
-#: ./templates/LandingPage/index.php:13
-#: ./templates/Users/register.php:16
-msgid "Your story"
-msgstr ""
-
-#: ./templates/LandingPage/index.php:13
-msgid "starts"
-msgstr ""
-
-#: ./templates/LandingPage/index.php:13
-msgid "here."
-msgstr ""
-
-#: ./templates/LandingPage/index.php:14
-msgid "Build your character, gather your party and roll the dice. A simple place to play RPG with the people you like."
-msgstr ""
-
-#: ./templates/LandingPage/index.php:17
-msgid "Your email"
-msgstr ""
-
-#: ./templates/LandingPage/index.php:18
-msgid "Enter your email"
-msgstr ""
-
-#: ./templates/LandingPage/index.php:20
-msgid "Get started"
-msgstr ""
-
-#: ./templates/Users/forgot_password.php:6
-#: ./templates/Users/login.php:24
-msgid "Forgot your password?"
-msgstr ""
-
-#: ./templates/Users/forgot_password.php:9
-msgid "Forgot your"
-msgstr ""
-
-#: ./templates/Users/forgot_password.php:9
-msgid "password?"
-msgstr ""
-
 #: ./templates/Users/forgot_password.php:10
-msgid "Enter your email and we will send you a link to choose a new password."
+#: ./templates/Users/forgot_password.php:24
+msgid "Reset password"
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:11
+#: ./templates/Users/reset_password.php:14
+msgid "Every road can be found again"
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:12
+msgid "Lost your map?"
 msgstr ""
 
 #: ./templates/Users/forgot_password.php:14
-#: ./templates/Users/login.php:15
-#: ./templates/Users/register.php:21
-msgid "Email"
+msgid "Lost traveler"
 msgstr ""
 
 #: ./templates/Users/forgot_password.php:18
-msgid "Send reset link"
+msgid "LOST MAP"
 msgstr ""
 
-#: ./templates/Users/forgot_password.php:23
+#: ./templates/Users/forgot_password.php:20
+msgid "Tell us your email and a messenger will bring you a new path."
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:25
+msgid "Enter the email of your passport and we will send you a link to choose a new secret word."
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:30
+#: ./templates/Users/login.php:33
+#: ./templates/Users/register.php:74
+msgid "Email"
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:36
+#: ./templates/Users/login.php:39
+#: ./templates/Users/register.php:79
+msgid "you@realm.com"
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:41
+msgid "Send me a new map"
+msgstr ""
+
+#: ./templates/Users/forgot_password.php:46
 msgid "Back to sign in"
 msgstr ""
 
-#: ./templates/Users/login.php:7
-#: ./templates/Users/login.php:27
-#: ./templates/Users/register.php:33
+#: ./templates/Users/login.php:11
 #: ./templates/element/header.php:26
 msgid "Sign in"
 msgstr ""
 
-#: ./templates/Users/login.php:10
-msgid "Welcome"
+#: ./templates/Users/login.php:12
+#: ./templates/Users/register.php:23
+msgid "Every journey begins with a name"
 msgstr ""
 
-#: ./templates/Users/login.php:10
-msgid "back."
+#: ./templates/Users/login.php:13
+msgid "Welcome back, traveler"
 msgstr ""
 
-#: ./templates/Users/login.php:11
-msgid "Sign in to continue your adventure."
+#: ./templates/Users/login.php:15
+msgid "Welcome home"
 msgstr ""
 
-#: ./templates/Users/login.php:19
-#: ./templates/Users/register.php:22
-msgid "Password"
+#: ./templates/Users/login.php:23
+msgid "Your campaigns, characters and worlds are waiting where you left them."
 msgstr ""
 
-#: ./templates/Users/login.php:34
-msgid "New here?"
+#: ./templates/Users/login.php:43
+#: ./templates/Users/register.php:83
+msgid "Secret word"
 msgstr ""
 
-#: ./templates/Users/login.php:35
-#: ./templates/Users/register.php:8
-msgid "Create an account"
+#: ./templates/Users/login.php:52
+msgid "Lost your map? Reset password"
+msgstr ""
+
+#: ./templates/Users/login.php:55
+msgid "Resume the journey"
+msgstr ""
+
+#: ./templates/Users/register.php:14
+msgid "Wanderer"
+msgstr ""
+
+#: ./templates/Users/register.php:14
+msgid "Explores worlds"
+msgstr ""
+
+#: ./templates/Users/register.php:15
+msgid "Lorekeeper"
+msgstr ""
+
+#: ./templates/Users/register.php:15
+msgid "Writes the lore"
 msgstr ""
 
 #: ./templates/Users/register.php:16
-msgid "starts here."
+msgid "Game Master"
 msgstr ""
 
-#: ./templates/Users/register.php:17
-msgid "Create your account and gather your party."
+#: ./templates/Users/register.php:16
+msgid "Runs campaigns"
 msgstr ""
 
 #: ./templates/Users/register.php:20
-msgid "Name"
+msgid "Nameless one"
 msgstr ""
 
-#: ./templates/Users/register.php:23
-#: ./templates/Users/reset_password.php:20
-msgid "Confirm password"
+#: ./templates/Users/register.php:22
+msgid "Create an account"
 msgstr ""
 
-#: ./templates/Users/register.php:25
-msgid "Create account"
+#: ./templates/Users/register.php:24
+msgid "Begin your legend"
 msgstr ""
 
-#: ./templates/Users/register.php:32
-msgid "Already have an account?"
+#: ./templates/Users/register.php:30
+msgid "NEW BLOOD"
 msgstr ""
 
-#: ./templates/Users/reset_password.php:8
+#: ./templates/Users/register.php:31
+msgid "FIRST STEP"
+msgstr ""
+
+#: ./templates/Users/register.php:33
+msgid "Your passport fills with stamps as you create campaigns, characters and worlds."
+msgstr ""
+
+#: ./templates/Users/register.php:46
+msgid "Choose your path"
+msgstr ""
+
+#: ./templates/Users/register.php:66
+msgid "Traveler name"
+msgstr ""
+
+#: ./templates/Users/register.php:70
+msgid "How shall the bards call you?"
+msgstr ""
+
+#: ./templates/Users/register.php:92
+#: ./templates/Users/reset_password.php:48
+msgid "Repeat the secret word"
+msgstr ""
+
+#: ./templates/Users/register.php:102
+msgid "Stamp my passport"
+msgstr ""
+
+#: ./templates/Users/reset_password.php:13
+#: ./templates/Users/reset_password.php:33
 msgid "Choose a new password"
 msgstr ""
 
 #: ./templates/Users/reset_password.php:15
-msgid "Choose a new"
+msgid "Draw a new map"
 msgstr ""
 
-#: ./templates/Users/reset_password.php:15
-msgid "password."
+#: ./templates/Users/reset_password.php:21
+msgid "NEW MAP"
 msgstr ""
 
-#: ./templates/Users/reset_password.php:16
+#: ./templates/Users/reset_password.php:23
+msgid "Choose a new secret word. Your campaigns, characters and worlds stay where they are."
+msgstr ""
+
+#: ./templates/Users/reset_password.php:34
 msgid "Use at least {0} characters."
 msgstr ""
 
-#: ./templates/Users/reset_password.php:19
-msgid "New password"
+#: ./templates/Users/reset_password.php:39
+msgid "New secret word"
 msgstr ""
 
-#: ./templates/Users/reset_password.php:22
-msgid "Save password"
+#: ./templates/Users/reset_password.php:58
+msgid "Save my new map"
+msgstr ""
+
+#: ./templates/element/auth/passport.php:13
+msgid "Traveler’s passport"
+msgstr ""
+
+#: ./templates/element/auth/passport.php:16
+msgid "TRAVELER’S PASSPORT"
+msgstr ""
+
+#: ./templates/element/auth/passport.php:25
+msgid "Class"
+msgstr ""
+
+#: ./templates/element/auth/passport.php:26
+msgid "Origin"
+msgstr ""
+
+#: ./templates/element/auth/passport.php:26
+msgid "Unknown lands"
+msgstr ""
+
+#: ./templates/element/auth/tabs.php:10
+msgid "Account"
+msgstr ""
+
+#: ./templates/element/auth/tabs.php:13
+msgid "Continue journey"
+msgstr ""
+
+#: ./templates/element/auth/tabs.php:16
+msgid "New traveler"
 msgstr ""
 
 #: ./templates/element/header.php:14
@@ -263,8 +640,32 @@ msgstr ""
 msgid "Community"
 msgstr ""
 
-#: ./templates/element/header.php:21
-msgid "Log out"
+#: ./templates/element/landing_hero.php:12
+msgid "Your story"
+msgstr ""
+
+#: ./templates/element/landing_hero.php:12
+msgid "starts"
+msgstr ""
+
+#: ./templates/element/landing_hero.php:12
+msgid "here."
+msgstr ""
+
+#: ./templates/element/landing_hero.php:13
+msgid "Build your character, gather your party and roll the dice. A simple place to play RPG with the people you like."
+msgstr ""
+
+#: ./templates/element/landing_hero.php:16
+msgid "Your email"
+msgstr ""
+
+#: ./templates/element/landing_hero.php:17
+msgid "Enter your email"
+msgstr ""
+
+#: ./templates/element/landing_hero.php:19
+msgid "Get started"
 msgstr ""
 
 #: ./templates/element/language_switcher.php:12

@@ -54,6 +54,17 @@ class UsersTableTest extends TestCase
         $this->assertTrue((new DefaultPasswordHasher())->check('password123', (string)$user->password));
     }
 
+    public function testTravelerClass(): void
+    {
+        foreach (UsersTable::TRAVELER_CLASSES as $class) {
+            $user = $this->Users->newEntity(['traveler_class' => $class] + $this->validRegistration(), ['validate' => 'register']);
+            $this->assertArrayNotHasKey('traveler_class', $user->getErrors(), $class);
+        }
+
+        $user = $this->Users->newEntity(['traveler_class' => 'necromancer'] + $this->validRegistration(), ['validate' => 'register']);
+        $this->assertArrayHasKey('traveler_class', $user->getErrors());
+    }
+
     public function testRegisterRequiresFields(): void
     {
         $user = $this->Users->newEntity([], ['validate' => 'register']);

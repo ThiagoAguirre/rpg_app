@@ -107,6 +107,9 @@ class Application extends BaseApplication implements AuthenticationServiceProvid
             // Cross Site Request Forgery (CSRF) Protection Middleware
             // https://book.cakephp.org/5/en/security/csrf.html#cross-site-request-forgery-csrf-middleware
             ->add(new CsrfProtectionMiddleware([
+                // Unique name: cookies on localhost are shared by every app/port,
+                // so another app's "csrfToken" cookie would break our forms.
+                'cookieName' => 'maniadice_csrf',
                 'httponly' => true,
             ]));
 

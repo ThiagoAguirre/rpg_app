@@ -1,37 +1,60 @@
 <?php
 /**
+ * Login: "Continue journey".
+ *
  * @var \App\View\AppView $this
  * @var string $lang
  * @var array<string, string> $providers
  */
+use App\View\AuthIcons;
+
 $this->assign('title', __('Sign in'));
+$this->assign('kicker', __('Every journey begins with a name'));
+$this->assign('heading', __('Welcome back, traveler'));
+$this->assign('passport', $this->element('auth/passport', [
+    'name' => __('Welcome home'),
+    'className' => '—',
+    'emblem' => AuthIcons::PIN,
+    'stamps' => [
+        ['label' => 'EMBERFALL', 'color' => '#E2B57A', 'rot' => -10],
+        ['label' => 'NORTH PASS', 'color' => '#EFE3D3', 'rot' => 7],
+        ['label' => 'SALT COAST', 'color' => '#F0937A', 'rot' => -3],
+    ],
+    'note' => __('Your campaigns, characters and worlds are waiting where you left them.'),
+]));
 ?>
-<section class="md-card">
-    <h1><?= __('Welcome') ?> <em><?= __('back.') ?></em></h1>
-    <p class="lead"><?= __('Sign in to continue your adventure.') ?></p>
+<?= $this->element('auth/tabs', ['active' => 'login']) ?>
 
-    <?= $this->Form->create(null, ['url' => ['_name' => 'login', 'lang' => $lang, '?' => $this->request->getQueryParams()]]) ?>
-        <div class="md-field">
-            <?= $this->Form->label('email', __('Email')) ?>
-            <?= $this->Form->email('email', ['id' => 'email', 'required' => true, 'autocomplete' => 'email', 'autofocus' => true]) ?>
-        </div>
-        <div class="md-field">
-            <?= $this->Form->label('password', __('Password')) ?>
-            <?= $this->Form->password('password', ['id' => 'password', 'required' => true, 'autocomplete' => 'current-password']) ?>
-        </div>
-        <div class="md-row">
-            <span></span>
-            <a href="<?= $this->Url->build(['_name' => 'forgotPassword', 'lang' => $lang]) ?>"><?= __('Forgot your password?') ?></a>
-        </div>
-        <div class="md-actions">
-            <button type="submit" class="btn-red"><?= __('Sign in') ?></button>
-        </div>
-    <?= $this->Form->end() ?>
+<?= $this->Form->create(null, [
+    'url' => ['_name' => 'login', 'lang' => $lang, '?' => $this->request->getQueryParams()],
+    'class' => 'auth-fields',
+]) ?>
+    <label class="auth-field">
+        <?= __('Email') ?>
+        <?= $this->Form->email('email', [
+            'class' => 'field',
+            'required' => true,
+            'autocomplete' => 'email',
+            'autofocus' => true,
+            'placeholder' => __('you@realm.com'),
+        ]) ?>
+    </label>
+    <label class="auth-field">
+        <?= __('Secret word') ?>
+        <?= $this->Form->password('password', [
+            'class' => 'field',
+            'required' => true,
+            'autocomplete' => 'current-password',
+            'placeholder' => '••••••••',
+        ]) ?>
+    </label>
 
-    <?= $this->element('social_buttons') ?>
+    <a class="auth-reset" href="<?= $this->Url->build(['_name' => 'forgotPassword', 'lang' => $lang]) ?>"><?= __('Lost your map? Reset password') ?></a>
 
-    <p class="md-foot">
-        <?= __('New here?') ?>
-        <a href="<?= $this->Url->build(['_name' => 'register', 'lang' => $lang]) ?>"><?= __('Create an account') ?></a>
-    </p>
-</section>
+    <button type="submit" class="btn-red auth-submit">
+        <?= __('Resume the journey') ?>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+    </button>
+<?= $this->Form->end() ?>
+
+<?= $this->element('social_buttons') ?>

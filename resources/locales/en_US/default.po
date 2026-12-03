@@ -48,6 +48,9 @@ msgstr ""
 msgid "Please enter a valid email address."
 msgstr ""
 
+msgid "Please choose a valid path."
+msgstr ""
+
 msgid "Please enter a password."
 msgstr ""
 
@@ -63,16 +66,385 @@ msgstr ""
 msgid "This email is already registered."
 msgstr ""
 
-msgid "Home"
+msgid "Studio"
 msgstr ""
 
-msgid "Hello,"
+msgid "Stories"
 msgstr ""
 
-msgid "Your adventures will appear here soon."
+msgid "Arcs, chapters and plot."
+msgstr ""
+
+msgid "New arc or chapter…"
+msgstr ""
+
+msgid "Characters"
+msgstr ""
+
+msgid "Heroes, villains and sidekicks."
+msgstr ""
+
+msgid "Character name…"
+msgstr ""
+
+msgid "Items"
+msgstr ""
+
+msgid "Weapons, relics and objects."
+msgstr ""
+
+msgid "Item name…"
+msgstr ""
+
+msgid "Spells"
+msgstr ""
+
+msgid "Spells, powers and magic systems."
+msgstr ""
+
+msgid "Spell name…"
+msgstr ""
+
+msgid "Creatures"
+msgstr ""
+
+msgid "Beasts, monsters and races."
+msgstr ""
+
+msgid "Creature name…"
+msgstr ""
+
+msgid "Grimoire"
+msgstr ""
+
+msgid "Rules, rituals and hidden knowledge."
+msgstr ""
+
+msgid "New grimoire entry…"
+msgstr ""
+
+msgid "Armor"
+msgstr ""
+
+msgid "Protection, shields and outfits."
+msgstr ""
+
+msgid "Armor name…"
+msgstr ""
+
+msgid "Universe"
+msgstr ""
+
+msgid "Realms, places and geography."
+msgstr ""
+
+msgid "New place or realm…"
+msgstr ""
+
+msgid "Library"
+msgstr ""
+
+msgid "Explore"
+msgstr ""
+
+msgid "Timeline"
+msgstr ""
+
+msgid "Draft"
+msgstr ""
+
+msgid "Editing"
+msgstr ""
+
+msgid "In progress"
+msgstr ""
+
+msgid "{0} record"
+msgstr ""
+
+msgid "{0} records"
+msgstr ""
+
+msgid "{0} chapter"
+msgstr ""
+
+msgid "{0} chapters"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "{0}: “{1}” added"
+msgstr ""
+
+msgid "Story “{0}” created"
+msgstr ""
+
+msgid "Welcome to ManiaDiceRpg, {0}! Start by creating your first story."
+msgstr ""
+
+msgid "Main"
+msgstr ""
+
+msgid "Notifications"
+msgstr ""
+
+msgid "Mark as read"
+msgstr ""
+
+msgid "Account menu"
+msgstr ""
+
+msgid "My stories"
+msgstr ""
+
+msgid "Activity"
+msgstr ""
+
+msgid "New story"
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Log out"
+msgstr ""
+
+msgid "Shortcuts"
+msgstr ""
+
+msgid "Your Worlds,"
+msgstr ""
+
+msgid "Your Stories"
+msgstr ""
+
+msgid "Create, organize and expand your universes in one place."
+msgstr ""
+
+msgid "New Story"
+msgstr ""
+
+msgid "Nothing here yet. Add the first one."
+msgstr ""
+
+msgid "Add entry"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Castle on a cliff at sunset"
+msgstr ""
+
+msgid "New Project"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "Search stories"
+msgstr ""
+
+msgid "Search by title…"
+msgstr ""
+
+msgid "No stories found."
+msgstr ""
+
+msgid "Explore your world"
+msgstr ""
+
+msgid "Your actions show up here: new stories, characters, items and more."
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "E.g.: The Vermilion Chronicles"
+msgstr ""
+
+msgid "Give your story a title."
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Chapters"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Create"
 msgstr ""
 
 msgid "Tabletop RPG, online"
+msgstr ""
+
+msgid "Reset password"
+msgstr ""
+
+msgid "Every road can be found again"
+msgstr ""
+
+msgid "Lost your map?"
+msgstr ""
+
+msgid "Lost traveler"
+msgstr ""
+
+msgid "LOST MAP"
+msgstr ""
+
+msgid "Tell us your email and a messenger will bring you a new path."
+msgstr ""
+
+msgid "Enter the email of your passport and we will send you a link to choose a new secret word."
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "you@realm.com"
+msgstr ""
+
+msgid "Send me a new map"
+msgstr ""
+
+msgid "Back to sign in"
+msgstr ""
+
+msgid "Sign in"
+msgstr ""
+
+msgid "Every journey begins with a name"
+msgstr ""
+
+msgid "Welcome back, traveler"
+msgstr ""
+
+msgid "Welcome home"
+msgstr ""
+
+msgid "Your campaigns, characters and worlds are waiting where you left them."
+msgstr ""
+
+msgid "Secret word"
+msgstr ""
+
+msgid "Lost your map? Reset password"
+msgstr ""
+
+msgid "Resume the journey"
+msgstr ""
+
+msgid "Wanderer"
+msgstr ""
+
+msgid "Explores worlds"
+msgstr ""
+
+msgid "Lorekeeper"
+msgstr ""
+
+msgid "Writes the lore"
+msgstr ""
+
+msgid "Game Master"
+msgstr ""
+
+msgid "Runs campaigns"
+msgstr ""
+
+msgid "Nameless one"
+msgstr ""
+
+msgid "Create an account"
+msgstr ""
+
+msgid "Begin your legend"
+msgstr ""
+
+msgid "NEW BLOOD"
+msgstr ""
+
+msgid "FIRST STEP"
+msgstr ""
+
+msgid "Your passport fills with stamps as you create campaigns, characters and worlds."
+msgstr ""
+
+msgid "Choose your path"
+msgstr ""
+
+msgid "Traveler name"
+msgstr ""
+
+msgid "How shall the bards call you?"
+msgstr ""
+
+msgid "Repeat the secret word"
+msgstr ""
+
+msgid "Stamp my passport"
+msgstr ""
+
+msgid "Choose a new password"
+msgstr ""
+
+msgid "Draw a new map"
+msgstr ""
+
+msgid "NEW MAP"
+msgstr ""
+
+msgid "Choose a new secret word. Your campaigns, characters and worlds stay where they are."
+msgstr ""
+
+msgid "Use at least {0} characters."
+msgstr ""
+
+msgid "New secret word"
+msgstr ""
+
+msgid "Save my new map"
+msgstr ""
+
+msgid "Traveler’s passport"
+msgstr ""
+
+msgid "TRAVELER’S PASSPORT"
+msgstr ""
+
+msgid "Class"
+msgstr ""
+
+msgid "Origin"
+msgstr ""
+
+msgid "Unknown lands"
+msgstr ""
+
+msgid "Account"
+msgstr ""
+
+msgid "Continue journey"
+msgstr ""
+
+msgid "New traveler"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Community"
 msgstr ""
 
 msgid "Your story"
@@ -94,93 +466,6 @@ msgid "Enter your email"
 msgstr ""
 
 msgid "Get started"
-msgstr ""
-
-msgid "Forgot your password?"
-msgstr ""
-
-msgid "Forgot your"
-msgstr ""
-
-msgid "password?"
-msgstr ""
-
-msgid "Enter your email and we will send you a link to choose a new password."
-msgstr ""
-
-msgid "Email"
-msgstr ""
-
-msgid "Send reset link"
-msgstr ""
-
-msgid "Back to sign in"
-msgstr ""
-
-msgid "Sign in"
-msgstr ""
-
-msgid "Welcome"
-msgstr ""
-
-msgid "back."
-msgstr ""
-
-msgid "Sign in to continue your adventure."
-msgstr ""
-
-msgid "Password"
-msgstr ""
-
-msgid "New here?"
-msgstr ""
-
-msgid "Create an account"
-msgstr ""
-
-msgid "starts here."
-msgstr ""
-
-msgid "Create your account and gather your party."
-msgstr ""
-
-msgid "Name"
-msgstr ""
-
-msgid "Confirm password"
-msgstr ""
-
-msgid "Create account"
-msgstr ""
-
-msgid "Already have an account?"
-msgstr ""
-
-msgid "Choose a new password"
-msgstr ""
-
-msgid "Choose a new"
-msgstr ""
-
-msgid "password."
-msgstr ""
-
-msgid "Use at least {0} characters."
-msgstr ""
-
-msgid "New password"
-msgstr ""
-
-msgid "Save password"
-msgstr ""
-
-msgid "About"
-msgstr ""
-
-msgid "Community"
-msgstr ""
-
-msgid "Log out"
 msgstr ""
 
 msgid "Change language"

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace App\Controller;
 
 /**
- * Logged in area. Intentionally empty for now.
+ * Logged in area: the "Estúdio".
  */
 class HomeController extends AppController
 {
@@ -13,5 +13,6 @@ class HomeController extends AppController
      */
     public function index(): void
     {
+        $this->viewBuilder()->setLayout('studio');
     }
 }

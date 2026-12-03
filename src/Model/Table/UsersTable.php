@@ -20,6 +20,13 @@ class UsersTable extends Table
     public const RESET_TOKEN_TTL = '+1 hour';
 
     /**
+     * Paths a traveler can choose when signing up.
+     *
+     * @var list<string>
+     */
+    public const TRAVELER_CLASSES = ['wanderer', 'scholar', 'master'];
+
+    /**
      * @param array<string, mixed> $config Config
      * @return void
      */
@@ -63,6 +70,10 @@ class UsersTable extends Table
         $validator
             ->scalar('password')
             ->allowEmptyString('password');
+
+        $validator
+            ->inList('traveler_class', self::TRAVELER_CLASSES, __('Please choose a valid path.'))
+            ->allowEmptyString('traveler_class');
 
         $validator
             ->inList('locale', ['en', 'pt', 'es'])
